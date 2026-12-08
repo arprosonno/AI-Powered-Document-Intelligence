@@ -1,0 +1,2 @@
+invoice_number,supplier_name,customer_name,subtotal,tax,total,currency
+INV-1002,CareOps Co,Care Guide,200.0,20.0,999.0,USD
