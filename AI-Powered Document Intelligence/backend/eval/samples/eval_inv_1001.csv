@@ -1,0 +1,2 @@
+invoice_number,supplier_name,customer_name,subtotal,tax,total,currency
+INV-1001,MedSupply BD,Care Guide,500.0,75.0,575.0,USD
